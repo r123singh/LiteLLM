@@ -1,0 +1,75 @@
+# ByteMind AI Agents - .gitignore
+
+# ByteMind Agent: Always ignore sensitive and environment-specific files.
+
+# Environment variable files and credentials
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*~ 
+*.swp
+*.bak
+
+# VSCode & Editor folders
+.vscode/
+.idea/
+*.code-workspace
+
+# Virtual environments
+venv/
+env/
+myenv/
+.venv/
+.python-version
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# ByteMind LLM logs and auto-generated data
+logs/
+*.log
+
+# Autogen cache and temp files
+autogen_cache/
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Test output
+htmlcov/
+coverage.*
+.tox/
+.nox/
+pytest_cache/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Ignore model/data output and weights (add your own as needed)
+*.pt
+*.ckpt
+*.pth
+*.h5
+*.onnx
+
+# Ignore pip requirements outputs
+*.txt
+
+# Node.js (if used for tools or UI)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Others (customize as needed)
+0.23.1
